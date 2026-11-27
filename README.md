@@ -1,4 +1,4 @@
-\# Sistema de Gestión de Inventarios
+# Sistema de Gestión de Inventarios
 
 
 
@@ -8,53 +8,53 @@ Su objetivo es facilitar la organización de los productos de una empresa.
 
 
 
-\## Instalación
+## Instalación
 
 
 
-1\. Clonar el repositorio.
+1. Clonar el repositorio.
 
-2\. Instalar las dependencias necesarias.
+2. Instalar las dependencias necesarias.
 
-3\. Configurar la base de datos.
+3. Configurar la base de datos.
 
-4\. Ejecutar el sistema.
-
-
-
-\## Tecnologías utilizadas
+4. Ejecutar el sistema.
 
 
 
-\- Python
-
-\- MySQL
-
-\- HTML y CSS
-
-\- Git y GitHub
+## Tecnologías utilizadas
 
 
 
-\## Características
+- Python
+
+- MySQL
+
+- HTML y CSS
+
+- Git y GitHub
 
 
 
-\- Registro de productos.
-
-\- Control de existencias.
-
-\- Generación de reportes.
+## Características
 
 
 
-El sistema permite una \*\*gestión eficiente del inventario\*\*.
+- Registro de productos.
+
+- Control de existencias.
+
+- Generación de reportes.
 
 
 
-Más información en \[GitHub](https://github.com).
+El sistema permite una **gestión eficiente del inventario**.
 
 
 
-!\[Imagen del proyecto](https://placehold.co/800x300/png?text=Sistema+de+Inventarios)
+Más información en [GitHub](https://github.com).
+
+
+
+![Imagen del proyecto](https://placehold.co/800x300/png?text=Sistema+de+Inventarios)
 
